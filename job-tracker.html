@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System – Job Notification Tracker</title>
+  <link rel="stylesheet" href="design-system.css">
+</head>
+<body>
+  <div class="jn-app">
+    <div class="jn-shell">
+      <header class="jn-header">
+        <div class="jn-header__brand">Job Notification Tracker</div>
+        <div class="jn-header__nav-wrapper">
+          <nav class="jn-nav" id="jn-nav">
+            <a href="#/dashboard" class="jn-nav__link" data-route="dashboard">Dashboard</a>
+            <a href="#/saved" class="jn-nav__link" data-route="saved">Saved</a>
+            <a href="#/digest" class="jn-nav__link" data-route="digest">Digest</a>
+            <a href="#/settings" class="jn-nav__link" data-route="settings">Settings</a>
+            <a href="#/proof" class="jn-nav__link" data-route="proof">Proof</a>
+          </nav>
+          <button class="jn-header__menu-toggle" id="jn-menu-toggle" aria-label="Toggle navigation">
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main class="jn-main">
+        <section id="jn-page">
+          <h1 class="jn-page-heading" id="jn-page-title">Dashboard</h1>
+          <p class="jn-page-subtext" id="jn-page-subtext">
+            This section will be built in the next step.
+          </p>
+          <div id="jn-filters" class="mt-lg"></div>
+          <div id="jn-job-list" class="mt-lg"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="job-tracker.js"></script>
+</body>
+</html>
+

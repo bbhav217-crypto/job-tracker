@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System - Design System Showcase</title>
+  <link rel="stylesheet" href="design-system.css">
+  <style>
+    .showcase-section {
+      margin-bottom: var(--spacing-xl);
+    }
+    
+    .showcase-section__title {
+      font-size: var(--font-size-heading);
+      margin-bottom: var(--spacing-md);
+      padding-bottom: var(--spacing-sm);
+      border-bottom: 1px solid var(--color-border);
+    }
+    
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--spacing-md);
+      margin-bottom: var(--spacing-lg);
+    }
+    
+    .color-swatch {
+      padding: var(--spacing-md);
+      border: 1px solid var(--color-border);
+      border-radius: var(--border-radius);
+      margin-bottom: var(--spacing-sm);
+    }
+    
+    .color-swatch__box {
+      width: 100%;
+      height: 80px;
+      border-radius: var(--border-radius);
+      margin-bottom: var(--spacing-xs);
+      border: 1px solid var(--color-border);
+    }
+    
+    .color-swatch--bg .color-swatch__box { background-color: var(--color-bg); }
+    .color-swatch--text .color-swatch__box { background-color: var(--color-text-primary); }
+    .color-swatch--accent .color-swatch__box { background-color: var(--color-accent); }
+    .color-swatch--success .color-swatch__box { background-color: var(--color-success); }
+    .color-swatch--warning .color-swatch__box { background-color: var(--color-warning); }
+    
+    .spacing-demo {
+      display: flex;
+      align-items: center;
+      margin-bottom: var(--spacing-sm);
+    }
+    
+    .spacing-demo__visual {
+      background-color: var(--color-accent);
+      height: 20px;
+      margin-right: var(--spacing-sm);
+    }
+    
+    .component-demo {
+      padding: var(--spacing-md);
+      border: 1px solid var(--color-border);
+      border-radius: var(--border-radius);
+      background-color: var(--color-white);
+    }
+    
+    .component-demo__title {
+      font-weight: var(--font-weight-medium);
+      margin-bottom: var(--spacing-sm);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--color-text-muted);
+    }
+    
+    .button-group {
+      display: flex;
+      gap: var(--spacing-sm);
+      flex-wrap: wrap;
+      margin-bottom: var(--spacing-md);
+    }
+    
+    .typography-sample {
+      margin-bottom: var(--spacing-md);
+    }
+    
+    .showcase-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: var(--spacing-lg) var(--spacing-md);
+    }
+  </style>
+</head>
+<body>
+  <div class="layout-container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="top-bar__left">KodNest Premium Build System</div>
+      <div class="top-bar__center">Design System Showcase</div>
+      <div class="top-bar__right">
+        <span class="status-badge status-badge--shipped">Shipped</span>
+      </div>
+    </div>
+
+    <!-- Context Header -->
+    <div class="context-header">
+      <h1>Design System Showcase</h1>
+      <p class="context-header__subtext">A comprehensive demonstration of the KodNest Premium Build System components, colors, typography, and layout patterns.</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Primary Workspace -->
+      <div class="primary-workspace">
+        <div class="showcase-container">
+          
+          <!-- Color System -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Color System</h2>
+            <div class="showcase-grid">
+              <div class="color-swatch color-swatch--bg">
+                <div class="color-swatch__box"></div>
+                <div><strong>Background</strong></div>
+                <div class="text-muted">#F7F6F3</div>
+              </div>
+              <div class="color-swatch color-swatch--text">
+                <div class="color-swatch__box"></div>
+                <div><strong>Primary Text</strong></div>
+                <div class="text-muted">#111111</div>
+              </div>
+              <div class="color-swatch color-swatch--accent">
+                <div class="color-swatch__box"></div>
+                <div><strong>Accent</strong></div>
+                <div class="text-muted">#8B0000</div>
+              </div>
+              <div class="color-swatch color-swatch--success">
+                <div class="color-swatch__box"></div>
+                <div><strong>Success</strong></div>
+                <div class="text-muted">#4A7C59</div>
+              </div>
+              <div class="color-swatch color-swatch--warning">
+                <div class="color-swatch__box"></div>
+                <div><strong>Warning</strong></div>
+                <div class="text-muted">#B8860B</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Typography -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Typography</h2>
+            <div class="component-demo">
+              <div class="typography-sample">
+                <h1>Heading 1 - Serif Font</h1>
+                <p class="text-muted">Large, confident serif heading for page titles</p>
+              </div>
+              <div class="typography-sample">
+                <h2>Heading 2 - Serif Font</h2>
+                <p class="text-muted">Medium serif heading for section titles</p>
+              </div>
+              <div class="typography-sample">
+                <h3>Heading 3 - Serif Font</h3>
+                <p class="text-muted">Smaller serif heading for subsections</p>
+              </div>
+              <div class="typography-sample">
+                <p>Body text uses a clean sans-serif font. This is the default body text at 16px with a line height of 1.7. The text is readable and comfortable, with a maximum width of 720px to ensure optimal reading experience.</p>
+                <p class="text-large">Large body text at 18px for emphasis or important content.</p>
+                <p class="text-muted">Muted text for secondary information or less important content.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Spacing System -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Spacing System</h2>
+            <div class="component-demo">
+              <div class="spacing-demo">
+                <div class="spacing-demo__visual" style="width: var(--spacing-xs);"></div>
+                <div>8px (xs) - Tight spacing, icon padding</div>
+              </div>
+              <div class="spacing-demo">
+                <div class="spacing-demo__visual" style="width: var(--spacing-sm);"></div>
+                <div>16px (sm) - Standard spacing, card padding</div>
+              </div>
+              <div class="spacing-demo">
+                <div class="spacing-demo__visual" style="width: var(--spacing-md);"></div>
+                <div>24px (md) - Section spacing, larger gaps</div>
+              </div>
+              <div class="spacing-demo">
+                <div class="spacing-demo__visual" style="width: var(--spacing-lg);"></div>
+                <div>40px (lg) - Major section breaks</div>
+              </div>
+              <div class="spacing-demo">
+                <div class="spacing-demo__visual" style="width: var(--spacing-xl);"></div>
+                <div>64px (xl) - Page-level spacing</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Buttons -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Buttons</h2>
+            <div class="component-demo">
+              <div class="component-demo__title">Primary Button</div>
+              <div class="button-group">
+                <button class="btn btn--primary">Primary Button</button>
+                <button class="btn btn--primary" disabled>Disabled</button>
+              </div>
+              
+              <div class="component-demo__title">Secondary Button</div>
+              <div class="button-group">
+                <button class="btn btn--secondary">Secondary Button</button>
+                <button class="btn btn--secondary" disabled>Disabled</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Inputs -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Form Inputs</h2>
+            <div class="component-demo">
+              <div class="mt-sm">
+                <label for="demo-input" class="label">
+                  Text Input
+                </label>
+                <input type="text" id="demo-input" class="input" placeholder="Enter text here">
+              </div>
+              
+              <div class="mt-md">
+                <label for="demo-textarea" class="label">
+                  Textarea
+                </label>
+                <textarea id="demo-textarea" class="textarea" placeholder="Enter longer text here"></textarea>
+              </div>
+              
+              <div class="mt-md">
+                <label class="checkbox">
+                  <input type="checkbox" name="demo-checkbox">
+                  <span>Checkbox option</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Cards</h2>
+            <div class="showcase-grid">
+              <div class="card">
+                <div class="card__header">Card Header</div>
+                <div class="card__body">
+                  <p>This is a card component with clean borders, balanced padding, and no drop shadows. Cards provide structure for content.</p>
+                </div>
+              </div>
+              <div class="card">
+                <div class="card__header">Another Card</div>
+                <div class="card__body">
+                  <p>Cards can contain any content. They maintain consistent spacing and styling throughout the system.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Status Badges -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Status Badges</h2>
+            <div class="component-demo">
+              <div class="button-group">
+                <span class="status-badge status-badge--not-started">Not Started</span>
+                <span class="status-badge status-badge--in-progress">In Progress</span>
+                <span class="status-badge status-badge--shipped">Shipped</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prompt Box -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Prompt Box</h2>
+            <div class="component-demo">
+              <div class="prompt-box">
+                Create a button component with primary and secondary variants following the KodNest design system.
+              </div>
+              <div class="prompt-box__actions">
+                <button class="btn btn--secondary btn--small">Copy</button>
+                <button class="btn btn--secondary btn--small">Build in Lovable</button>
+                <button class="btn btn--secondary btn--small">It Worked</button>
+                <button class="btn btn--secondary btn--small">Error</button>
+                <button class="btn btn--secondary btn--small">Add Screenshot</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Error State -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Error State</h2>
+            <div class="error-state">
+              <div class="error-state__title">Something went wrong</div>
+              <p>The component failed to build. Check your input and try again. Make sure all required fields are filled correctly.</p>
+            </div>
+          </div>
+
+          <!-- Empty State -->
+          <div class="showcase-section">
+            <h2 class="showcase-section__title">Empty State</h2>
+            <div class="empty-state">
+              <div class="empty-state__title">No components yet</div>
+              <p>Get started by creating your first component. Click the button below to begin.</p>
+              <div class="mt-md">
+                <button class="btn btn--primary">Create Component</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Secondary Panel -->
+      <div class="secondary-panel">
+        <div class="card">
+          <div class="card__header">Design Principles</div>
+          <div class="card__body">
+            <p class="text-muted">This design system follows four core principles:</p>
+            <ul class="mt-sm" style="padding-left: var(--spacing-md);">
+              <li class="mb-xs"><strong>Calm</strong> - No visual noise</li>
+              <li class="mb-xs"><strong>Intentional</strong> - Every element has purpose</li>
+              <li class="mb-xs"><strong>Coherent</strong> - Consistent patterns</li>
+              <li class="mb-xs"><strong>Confident</strong> - Clear hierarchy</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__header">Usage Guidelines</div>
+          <div class="card__body">
+            <p class="text-muted">Follow these rules:</p>
+            <ul class="mt-sm" style="padding-left: var(--spacing-md); font-size: 14px;">
+              <li class="mb-xs">Use only the defined spacing scale</li>
+              <li class="mb-xs">Maximum 4 colors across system</li>
+              <li class="mb-xs">150-200ms transitions only</li>
+              <li class="mb-xs">No gradients or glassmorphism</li>
+              <li class="mb-xs">Consistent border radius (4px)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__header">Quick Reference</div>
+          <div class="card__body">
+            <div class="prompt-box" style="font-size: 12px;">
+              .btn--primary<br>
+              .btn--secondary<br>
+              .input<br>
+              .textarea<br>
+              .card<br>
+              .status-badge<br>
+              .prompt-box
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proof Footer -->
+    <div class="proof-footer">
+      <div class="proof-footer__checklist">
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="ui-built" checked>
+          <span>UI Built</span>
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="logic-working" checked>
+          <span>Logic Working</span>
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="test-passed" checked>
+          <span>Test Passed</span>
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="deployed" checked>
+          <span>Deployed</span>
+        </label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

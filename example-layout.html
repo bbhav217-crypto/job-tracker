@@ -1,0 +1,109 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System - Example Layout</title>
+  <link rel="stylesheet" href="design-system.css">
+</head>
+<body>
+  <div class="layout-container">
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="top-bar__left">Project Name</div>
+      <div class="top-bar__center">Step 2 / 5</div>
+      <div class="top-bar__right">
+        <span class="status-badge status-badge--in-progress">In Progress</span>
+      </div>
+    </div>
+
+    <!-- Context Header -->
+    <div class="context-header">
+      <h1>Build Your Component</h1>
+      <p class="context-header__subtext">Create a reusable component that follows our design system principles.</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <!-- Primary Workspace (70%) -->
+      <div class="primary-workspace">
+        <div class="card">
+          <div class="card__header">Component Builder</div>
+          <div class="card__body">
+            <p>This is where the main product interaction happens. Clean cards, predictable components, no crowding.</p>
+            
+            <div class="mt-md">
+              <label for="component-name" class="label">
+                Component Name
+              </label>
+              <input type="text" id="component-name" class="input" placeholder="Enter component name">
+            </div>
+
+            <div class="mt-md">
+              <label for="component-description" class="label">
+                Description
+              </label>
+              <textarea id="component-description" class="textarea" placeholder="Describe your component"></textarea>
+            </div>
+
+            <div class="mt-md">
+              <div class="btn-group">
+                <button class="btn btn--primary">Build Component</button>
+                <button class="btn btn--secondary">Cancel</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary Panel (30%) -->
+      <div class="secondary-panel">
+        <div class="card">
+          <div class="card__header">Step Explanation</div>
+          <div class="card__body">
+            <p class="text-muted">Create a component that follows the design system. Use consistent spacing, typography, and colors.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__header">Copyable Prompt</div>
+          <div class="card__body">
+            <div class="prompt-box">
+              Create a button component with primary and secondary variants following the KodNest design system.
+            </div>
+            <div class="prompt-box__actions">
+              <button class="btn btn--secondary btn--small">Copy</button>
+              <button class="btn btn--secondary btn--small">Build in Lovable</button>
+              <button class="btn btn--secondary btn--small">It Worked</button>
+              <button class="btn btn--secondary btn--small">Error</button>
+              <button class="btn btn--secondary btn--small">Add Screenshot</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proof Footer -->
+    <div class="proof-footer">
+      <div class="proof-footer__checklist">
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="ui-built">
+          <span>UI Built</span>
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="logic-working">
+          <span>Logic Working</span>
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="test-passed">
+          <span>Test Passed</span>
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" name="proof" value="deployed">
+          <span>Deployed</span>
+        </label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
